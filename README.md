@@ -33,7 +33,7 @@ This project builds an interpretable decision tree model on the Acute Inflammati
 ### 🔹 Full Decision Tree
 The fully grown tree captures all patterns in the data but may be overly complex.
 
-![Full Tree](images/full_tree.png)
+![Full Tree](Images/full_tree.png)
 
 #### 📌 Insight
 - Root node splits on **lumbar pain** → strongest predictor  
@@ -47,7 +47,7 @@ The fully grown tree captures all patterns in the data but may be overly complex
 ### 🔹 Pruned Decision Tree
 After applying cost-complexity pruning, the tree becomes simpler and more interpretable while maintaining performance.
 
-![Pruned Tree](images/pruned.png)
+![Pruned Tree](Images/pruned.png)
 
 #### 📌 Insight
 - Reduced number of nodes and tree depth  
@@ -60,7 +60,7 @@ After applying cost-complexity pruning, the tree becomes simpler and more interp
 ### 🔹 Cost-Complexity Pruning Path
 This plot shows how model impurity changes with different values of `ccp_alpha`.
 
-![Pruning Path](images/Cost-Complexity.png)
+![Pruning Path](Images/Cost-Complexity.png)
 
 #### 📌 Insight
 - As `ccp_alpha` increases, the model becomes simpler due to more aggressive pruning  
